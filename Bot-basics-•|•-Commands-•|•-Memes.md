@@ -17,8 +17,7 @@ This makes:
 This is how to make your own meme
 
 *create_meme <#id> <caption1, caption2, caption3,> 
-               ^       ^             ^
-               |       |             |
-               |       |             |
-            id here first caption second caption
+
+
+
 The third caption is optional, only some meme templates support a third caption.
